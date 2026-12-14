@@ -1,0 +1,133 @@
+:root {
+  --pink: #EC4899;
+  --pink-hover: #DB2777;
+  --pink-soft: #FDF2F8;
+}
+
+.text-pink {
+  color: var(--pink) !important;
+}
+
+.bg-pink {
+  background-color: var(--pink) !important;
+  color: #FFFFFF !important;
+}
+
+.border-pink {
+  border-color: var(--pink) !important;
+}
+
+.btn-pink {
+  background-color: var(--pink);
+  border-color: var(--pink);
+  color: #FFFFFF;
+}
+
+.btn-pink:hover {
+  background-color: var(--pink-hover);
+  border-color: var(--pink-hover);
+  color: #FFFFFF;
+}
+
+.brand-logo {
+  width: 34px;
+  height: 34px;
+  background-color: var(--pink);
+  color: #FFFFFF;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+}
+
+.search-box {
+  max-width: 240px;
+}
+
+.hero-section {
+  background: linear-gradient(120deg, #F3F4F6 0%, #FCE7F3 100%), url("../images/banner.png") center/cover no-repeat;
+  background-blend-mode: overlay;
+}
+
+.feature-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: var(--pink-soft);
+  color: var(--pink);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.color-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.color-dot.active {
+  outline: 2px solid var(--pink);
+  outline-offset: 2px;
+}
+
+.product-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+.product-img {
+  height: 230px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.category-card {
+  transition: transform 0.25s ease;
+  overflow: hidden;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+}
+
+.category-img {
+  height: 110px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.subscribe-alert {
+  background-color: var(--pink-soft);
+}
+
+.subscribe-form {
+  min-width: 300px;
+}
+
+.modal-product-img {
+  height: 300px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+@media (max-width: 576px) {
+  .subscribe-form {
+    min-width: 100%;
+  }
+}
+header,
+nav.navbar,
+footer {
+  max-width: 1320px; 
+  width: 100%;
+  margin: 0 auto;
+}
